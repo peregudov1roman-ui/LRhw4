@@ -5,9 +5,9 @@ int main() {
     setlocale(LC_ALL, "RUS");
     int A, B, C;
     int portalOpen;
-    printf("Введите значения энергии для трёх кристаллов (A, B, C): ");
+    printf("Р’РІРµРґРёС‚Рµ Р·РЅР°С‡РµРЅРёСЏ СЌРЅРµСЂРіРёР№ С‚СЂРµС… РєСЂРёСЃС‚Р°Р»Р»РѕРІ (A, B, C): ");
     scanf("%d %d %d", &A, &B, &C);
     portalOpen = (A % 3 == 0) && (B % 3 == 0) && (C % 3 == 0);
-    printf("Портал открыт (1 - да, 0 - нет): %d\n", portalOpen);
+    printf("РџРѕСЂС‚Р°Р» РѕС‚РєСЂС‹С‚ (1 -РґР°, 0 - РЅРµС‚): %d\n", portalOpen);
     return 0;
 }
